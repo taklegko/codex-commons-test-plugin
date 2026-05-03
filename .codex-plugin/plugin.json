@@ -1,0 +1,27 @@
+{
+  "name": "codex-commons-test-plugin",
+  "version": "0.1.0",
+  "description": "Dev-only test plugin for validating the Codex Commons submission flow.",
+  "author": {
+    "name": "Marina Eremina",
+    "url": "https://github.com/taklegko"
+  },
+  "homepage": "https://github.com/taklegko/codex-commons-test-plugin",
+  "repository": "https://github.com/taklegko/codex-commons-test-plugin",
+  "license": "MIT",
+  "keywords": ["codex", "test", "marketplace"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Codex Commons Test Plugin",
+    "shortDescription": "Dev-only test plugin for Codex Commons validation.",
+    "longDescription": "A harmless fixture plugin used to test Codex Commons login, submission, pending state, and validation flow.",
+    "developerName": "Marina Eremina",
+    "category": "Developer Tools",
+    "capabilities": ["Read"],
+    "websiteURL": "https://github.com/taklegko/codex-commons-test-plugin",
+    "defaultPrompt": [
+      "Use the Codex Commons test plugin."
+    ],
+    "brandColor": "#111111"
+  }
+}
